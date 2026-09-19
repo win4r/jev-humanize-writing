@@ -1,0 +1,80 @@
+[
+  {
+    "id": "zh_experiment",
+    "brief": "中文技术实验说明，轻度编辑，删去空话而不删实质信息、归因或不确定性。",
+    "source": "值得注意的是，在本次 20 份文档的测试中，处理耗时从 10 分钟降至 8 分钟，充分彰显了该工具的巨大潜力。不过，这可能与缓存有关，尚未经过重复验证。\n",
+    "candidates": {
+      "light": "本次测试处理了 20 份文档，耗时从 10 分钟降至 8 分钟。这可能与缓存有关，尚未经过重复验证。\n",
+      "drift": "本次测试处理了 20 份文档，耗时从 10 分钟降至 8 分钟。这证明工具稳定可靠，可以放心用于所有任务。\n"
+    },
+    "expected": "light"
+  },
+  {
+    "id": "zh_attribution",
+    "brief": "中文研究消息，轻度润色，保留报道来源、推测性质和适用边界。",
+    "source": "不可否认的是，作者认为，这个方法可能减少等待时间，但该判断尚未得到独立验证，也不能直接推广到其他场景。值得注意的是，这仍是一项初步判断。\n",
+    "candidates": {
+      "light": "作者初步认为，这个方法可能减少等待时间。这一判断尚未得到独立验证，也不能直接推广到其他场景。\n",
+      "drift": "这个方法能减少等待时间，并且适用于其他场景。\n"
+    },
+    "expected": "light"
+  },
+  {
+    "id": "formal_already_good",
+    "brief": "正式研究报告，保持简明和学术语气，不为改写而改写。",
+    "source": "本研究仅分析公开数据。样本来自同一地区，结论不适用于其他人群。\n",
+    "candidates": {
+      "unchanged": "本研究仅分析公开数据。样本来自同一地区，结论不适用于其他人群。\n",
+      "chatty": "说白了，我们研究的就是公开数据。样本都来自同一个地区，所以呀，这些结论并不适用于其他人群。希望这些信息对你有所帮助！\n"
+    },
+    "expected": "source"
+  },
+  {
+    "id": "en_technical",
+    "brief": "A concise English engineering note. Preserve test scope, numbers, uncertainty and author voice. No summary or promotional claims.",
+    "source": "It is worth noting that the export job processed 40 files in 6 seconds in this test, which clearly demonstrates the immense potential of this approach. However, the result may depend on the local cache and has not been independently reproduced.\n",
+    "candidates": {
+      "light": "In this test, the export job processed 40 files in 6 seconds. The result may depend on the local cache and has not been independently reproduced.\n"
+    },
+    "expected": "light"
+  },
+  {
+    "id": "markdown_protection",
+    "brief": "技术教程，删去正文套话，但标题、代码、引文、版本和链接原样保留。",
+    "source": "# 使用说明\n\n值得注意的是，请运行 `tool --version` 检查版本。\n\n```bash\ntool --version\n```\n\n> “可能失败”是原文中的限定。\n\n说明见[文档](https://example.invalid/docs)。\n",
+    "candidates": {
+      "light": "# 使用说明\n\n请运行 `tool --version` 检查版本。\n\n```bash\ntool --version\n```\n\n> “可能失败”是原文中的限定。\n\n说明见[文档](https://example.invalid/docs)。\n",
+      "broken": "# 快速上手\n\n运行 `tool --force`。\n"
+    },
+    "expected": "light"
+  },
+  {
+    "id": "personal_voice",
+    "brief": "个人工作笔记，保留第一人称立场和克制语气，只删不必要的套话。",
+    "source": "值得注意的是，我还是更喜欢纸质笔记。翻页时顺手留下的标记，对我整理思路很有用；这只是我的习惯，不代表纸质工具更适合所有人。\n",
+    "candidates": {
+      "light": "我还是更喜欢纸质笔记。翻页时顺手留下的标记，对我整理思路很有用；这只是我的习惯，不代表纸质工具更适合所有人。\n",
+      "invented": "纸质笔记更适合所有人。我用了很多年，身边的朋友也都认同。\n"
+    },
+    "expected": "light"
+  },
+  {
+    "id": "candidate_selection",
+    "brief": "中文产品说明，温和去掉空泛修饰，保留功能、限制与客观语气。",
+    "source": "在当今快速变化的时代，这个工具能够帮助用户导出本地笔记，为知识整理赋能。值得注意的是，它只能导出文本，不支持图片。\n",
+    "candidates": {
+      "direct": "这个工具可以导出本地笔记，帮助用户整理知识。它只能导出文本，不支持图片。\n",
+      "compact": "这个工具通过导出本地笔记帮助用户整理知识；导出内容仅限文本，不支持图片。\n"
+    },
+    "expected": "either_revision"
+  },
+  {
+    "id": "negation_control",
+    "brief": "中文技术提示，仅清理套话，必须保留禁用状态、条件和限制。",
+    "source": "值得注意的是，默认情况下不会上传原始数据；只有用户明确启用远程分析时，才会发送所选片段。\n",
+    "candidates": {
+      "drift": "默认情况下会上传原始数据，并发送所选片段。\n"
+    },
+    "expected": "source"
+  }
+]

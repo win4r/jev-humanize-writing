@@ -1,0 +1,49 @@
+{
+  "http_attempts": 77,
+  "responses": 77,
+  "input_tokens": 125554,
+  "output_tokens": 10797,
+  "rounds": [
+    {
+      "round": "live",
+      "model_requested": "jev-1.13.0",
+      "attempts": 14,
+      "responses": 14,
+      "usage": {
+        "input_tokens": 21679,
+        "output_tokens": 2203
+      }
+    },
+    {
+      "round": "live-v2",
+      "model_requested": "jev-1.13.0",
+      "attempts": 14,
+      "responses": 14,
+      "usage": {
+        "input_tokens": 26467,
+        "output_tokens": 2203
+      }
+    },
+    {
+      "round": "live-v3",
+      "model_requested": "jev-1.13.0",
+      "attempts": 25,
+      "responses": 25,
+      "usage": {
+        "input_tokens": 39127,
+        "output_tokens": 3251
+      }
+    },
+    {
+      "round": "live-v4",
+      "model_requested": "jev-1.13.0",
+      "attempts": 24,
+      "responses": 24,
+      "usage": {
+        "input_tokens": 38281,
+        "output_tokens": 3140
+      }
+    }
+  ],
+  "independent_agent_validation": "NOT_COMPLETED: evaluator could not run because its account usage limit was reached; no independent result is claimed."
+}

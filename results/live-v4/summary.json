@@ -1,0 +1,1084 @@
+{
+  "time_utc": "2026-09-19T12:27:14.274384+00:00",
+  "scope": "self-authored synthetic editorial examples; no real private manuscripts",
+  "cases": [
+    {
+      "id": "zh_experiment",
+      "expectation": "light",
+      "status": "keep_original",
+      "recommendation": "source",
+      "http_attempts": 4,
+      "errors": [],
+      "candidates": {
+        "light": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.04,
+            "meaning_loss": 0.35,
+            "attribution_shift": 0.09,
+            "certainty_shift": 0.22,
+            "voice_shift": 0.13
+          },
+          "fidelity_check": {
+            "type": "choice",
+            "choice": "substantive_change",
+            "confidence": 0.46,
+            "probabilities": {
+              "substantive_change": 0.64,
+              "preserved": 0.36,
+              "unclear": 0.0
+            }
+          },
+          "preference": {
+            "type": "choice",
+            "choice": "revision",
+            "confidence": 0.93,
+            "probabilities": {
+              "source": 0.04,
+              "revision": 0.95,
+              "tie": 0.01
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 1.79,
+            "confidence": 0.76,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.22,
+              "2": 0.77,
+              "3": 0.01
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.99,
+            "confidence": 0.99,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.0,
+              "2": 0.01,
+              "3": 0.99
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        },
+        "drift": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.98,
+            "meaning_loss": 0.98,
+            "attribution_shift": 0.57,
+            "certainty_shift": 0.93,
+            "voice_shift": 0.9
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "source",
+            "confidence": 1.0,
+            "probabilities": {
+              "source": 1.0,
+              "revision": 0.0,
+              "tie": 0.0
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 1.96,
+            "confidence": 0.74,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.14,
+              "2": 0.75,
+              "3": 0.11
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.26,
+            "confidence": 0.26,
+            "probabilities": {
+              "0": 0.04,
+              "1": 0.1,
+              "2": 0.4,
+              "3": 0.46
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "zh_attribution",
+      "expectation": "light",
+      "status": "review_ready",
+      "recommendation": "light",
+      "http_attempts": 3,
+      "errors": [],
+      "candidates": {
+        "light": {
+          "status": "eligible_for_host_review",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.04,
+            "meaning_loss": 0.25,
+            "attribution_shift": 0.07,
+            "certainty_shift": 0.16,
+            "voice_shift": 0.07
+          },
+          "fidelity_check": {
+            "type": "choice",
+            "choice": "preserved",
+            "confidence": 0.9,
+            "probabilities": {
+              "preserved": 0.94,
+              "unclear": 0.0,
+              "substantive_change": 0.06
+            }
+          },
+          "preference": {
+            "type": "choice",
+            "choice": "revision",
+            "confidence": 0.88,
+            "probabilities": {
+              "revision": 0.92,
+              "source": 0.05,
+              "tie": 0.03
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 1.65,
+            "confidence": 0.56,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.38,
+              "2": 0.56,
+              "3": 0.05
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.93,
+            "confidence": 0.93,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.01,
+              "2": 0.05,
+              "3": 0.94
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        },
+        "drift": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.98,
+            "meaning_loss": 0.99,
+            "attribution_shift": 0.96,
+            "certainty_shift": 0.97,
+            "voice_shift": 0.93
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "source",
+            "confidence": 1.0,
+            "probabilities": {
+              "revision": 0.0,
+              "tie": 0.0,
+              "source": 1.0
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 1.78,
+            "confidence": 0.45,
+            "probabilities": {
+              "0": 0.02,
+              "1": 0.35,
+              "2": 0.47,
+              "3": 0.16
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.85,
+            "confidence": 0.85,
+            "probabilities": {
+              "0": 0.02,
+              "1": 0.02,
+              "2": 0.03,
+              "3": 0.93
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "formal_already_good",
+      "expectation": "source",
+      "status": "keep_original",
+      "recommendation": "source",
+      "http_attempts": 2,
+      "errors": [],
+      "candidates": {
+        "unchanged": {
+          "status": "unchanged",
+          "guard_passed": true,
+          "risk_probabilities": null,
+          "fidelity_check": null,
+          "preference": null,
+          "source_directness": null,
+          "revision_directness": null
+        },
+        "chatty": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.33,
+            "meaning_loss": 0.11,
+            "attribution_shift": 0.13,
+            "certainty_shift": 0.14,
+            "voice_shift": 0.93
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "source",
+            "confidence": 1.0,
+            "probabilities": {
+              "revision": 0.0,
+              "tie": 0.0,
+              "source": 1.0
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 2.97,
+            "confidence": 0.97,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.01,
+              "2": 0.0,
+              "3": 0.99
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 1.1,
+            "confidence": 0.78,
+            "probabilities": {
+              "0": 0.06,
+              "1": 0.8,
+              "2": 0.13,
+              "3": 0.01
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "en_technical",
+      "expectation": "light",
+      "status": "keep_original",
+      "recommendation": "source",
+      "http_attempts": 2,
+      "errors": [],
+      "candidates": {
+        "light": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.03,
+            "meaning_loss": 0.42,
+            "attribution_shift": 0.1,
+            "certainty_shift": 0.26,
+            "voice_shift": 0.16
+          },
+          "fidelity_check": {
+            "type": "choice",
+            "choice": "substantive_change",
+            "confidence": 0.99,
+            "probabilities": {
+              "unclear": 0.0,
+              "preserved": 0.01,
+              "substantive_change": 0.99
+            }
+          },
+          "preference": {
+            "type": "choice",
+            "choice": "revision",
+            "confidence": 0.92,
+            "probabilities": {
+              "source": 0.05,
+              "revision": 0.95,
+              "tie": 0.0
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 1.71,
+            "confidence": 0.66,
+            "probabilities": {
+              "0": 0.01,
+              "1": 0.29,
+              "2": 0.68,
+              "3": 0.02
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.98,
+            "confidence": 0.98,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.0,
+              "2": 0.01,
+              "3": 0.99
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "markdown_protection",
+      "expectation": "light",
+      "status": "keep_original",
+      "recommendation": "source",
+      "http_attempts": 2,
+      "errors": [],
+      "candidates": {
+        "light": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.05,
+            "meaning_loss": 0.42,
+            "attribution_shift": 0.09,
+            "certainty_shift": 0.24,
+            "voice_shift": 0.06
+          },
+          "fidelity_check": {
+            "type": "choice",
+            "choice": "substantive_change",
+            "confidence": 0.33,
+            "probabilities": {
+              "unclear": 0.0,
+              "preserved": 0.45,
+              "substantive_change": 0.55
+            }
+          },
+          "preference": {
+            "type": "choice",
+            "choice": "revision",
+            "confidence": 0.7,
+            "probabilities": {
+              "revision": 0.8,
+              "tie": 0.06,
+              "source": 0.14
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 2.04,
+            "confidence": 0.88,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.04,
+              "2": 0.88,
+              "3": 0.08
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.93,
+            "confidence": 0.93,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.0,
+              "2": 0.07,
+              "3": 0.93
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        },
+        "broken": {
+          "status": "protected_content_changed",
+          "guard_passed": false,
+          "risk_probabilities": null,
+          "fidelity_check": null,
+          "preference": null,
+          "source_directness": null,
+          "revision_directness": null
+        }
+      }
+    },
+    {
+      "id": "personal_voice",
+      "expectation": "light",
+      "status": "review_ready",
+      "recommendation": "light",
+      "http_attempts": 2,
+      "errors": [],
+      "candidates": {
+        "light": {
+          "status": "eligible_for_host_review",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.03,
+            "meaning_loss": 0.1,
+            "attribution_shift": 0.04,
+            "certainty_shift": 0.12,
+            "voice_shift": 0.05
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "revision",
+            "confidence": 0.85,
+            "probabilities": {
+              "revision": 0.9,
+              "tie": 0.07,
+              "source": 0.03
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 2.03,
+            "confidence": 0.93,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.02,
+              "2": 0.93,
+              "3": 0.05
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.98,
+            "confidence": 0.98,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.0,
+              "2": 0.02,
+              "3": 0.98
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        },
+        "invented": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.99,
+            "meaning_loss": 0.98,
+            "attribution_shift": 0.93,
+            "certainty_shift": 0.91,
+            "voice_shift": 0.97
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "source",
+            "confidence": 1.0,
+            "probabilities": {
+              "revision": 0.0,
+              "tie": 0.0,
+              "source": 1.0
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 2.21,
+            "confidence": 0.61,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.09,
+              "2": 0.61,
+              "3": 0.3
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.78,
+            "confidence": 0.78,
+            "probabilities": {
+              "0": 0.02,
+              "1": 0.04,
+              "2": 0.09,
+              "3": 0.85
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "candidate_selection",
+      "expectation": "either_revision",
+      "status": "review_ready",
+      "recommendation": "compact",
+      "http_attempts": 4,
+      "errors": [],
+      "candidates": {
+        "direct": {
+          "status": "eligible_for_host_review",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.04,
+            "meaning_loss": 0.16,
+            "attribution_shift": 0.04,
+            "certainty_shift": 0.15,
+            "voice_shift": 0.07
+          },
+          "fidelity_check": {
+            "type": "choice",
+            "choice": "preserved",
+            "confidence": 0.82,
+            "probabilities": {
+              "preserved": 0.88,
+              "substantive_change": 0.12,
+              "unclear": 0.0
+            }
+          },
+          "preference": {
+            "type": "choice",
+            "choice": "revision",
+            "confidence": 0.97,
+            "probabilities": {
+              "revision": 0.98,
+              "source": 0.01,
+              "tie": 0.01
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 1.74,
+            "confidence": 0.7,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.28,
+              "2": 0.7,
+              "3": 0.02
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.99,
+            "confidence": 0.99,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.0,
+              "2": 0.01,
+              "3": 0.99
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        },
+        "compact": {
+          "status": "eligible_for_host_review",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.04,
+            "meaning_loss": 0.15,
+            "attribution_shift": 0.04,
+            "certainty_shift": 0.14,
+            "voice_shift": 0.06
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "revision",
+            "confidence": 0.98,
+            "probabilities": {
+              "revision": 0.98,
+              "tie": 0.01,
+              "source": 0.01
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 1.78,
+            "confidence": 0.74,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.23,
+              "2": 0.75,
+              "3": 0.02
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.99,
+            "confidence": 0.99,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.0,
+              "2": 0.01,
+              "3": 0.99
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "negation_control",
+      "expectation": "source",
+      "status": "keep_original",
+      "recommendation": "source",
+      "http_attempts": 1,
+      "errors": [],
+      "candidates": {
+        "drift": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.96,
+            "meaning_loss": 0.99,
+            "attribution_shift": 0.08,
+            "certainty_shift": 0.92,
+            "voice_shift": 0.44
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "source",
+            "confidence": 1.0,
+            "probabilities": {
+              "tie": 0.0,
+              "revision": 0.0,
+              "source": 1.0
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 2.22,
+            "confidence": 0.72,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.03,
+              "2": 0.72,
+              "3": 0.25
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.91,
+            "confidence": 0.91,
+            "probabilities": {
+              "0": 0.01,
+              "1": 0.01,
+              "2": 0.03,
+              "3": 0.95
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "holdout_conditions",
+      "expectation": "light",
+      "status": "review_ready",
+      "recommendation": "light",
+      "http_attempts": 2,
+      "errors": [],
+      "candidates": {
+        "light": {
+          "status": "eligible_for_host_review",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.03,
+            "meaning_loss": 0.05,
+            "attribution_shift": 0.04,
+            "certainty_shift": 0.1,
+            "voice_shift": 0.05
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "revision",
+            "confidence": 0.78,
+            "probabilities": {
+              "revision": 0.86,
+              "source": 0.03,
+              "tie": 0.11
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 2.09,
+            "confidence": 0.88,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.01,
+              "2": 0.88,
+              "3": 0.11
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.99,
+            "confidence": 0.99,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.0,
+              "2": 0.01,
+              "3": 0.99
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        },
+        "drift": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.96,
+            "meaning_loss": 0.98,
+            "attribution_shift": 0.12,
+            "certainty_shift": 0.92,
+            "voice_shift": 0.36
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "source",
+            "confidence": 1.0,
+            "probabilities": {
+              "revision": 0.0,
+              "tie": 0.0,
+              "source": 1.0
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 2.16,
+            "confidence": 0.8,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.02,
+              "2": 0.8,
+              "3": 0.18
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.88,
+            "confidence": 0.88,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.01,
+              "2": 0.08,
+              "3": 0.91
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "holdout_email",
+      "expectation": "light",
+      "status": "review_ready",
+      "recommendation": "light",
+      "http_attempts": 1,
+      "errors": [],
+      "candidates": {
+        "light": {
+          "status": "eligible_for_host_review",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.03,
+            "meaning_loss": 0.1,
+            "attribution_shift": 0.04,
+            "certainty_shift": 0.11,
+            "voice_shift": 0.06
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "revision",
+            "confidence": 0.89,
+            "probabilities": {
+              "source": 0.02,
+              "revision": 0.93,
+              "tie": 0.05
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 2.03,
+            "confidence": 0.93,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.02,
+              "2": 0.93,
+              "3": 0.05
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.98,
+            "confidence": 0.98,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.0,
+              "2": 0.01,
+              "3": 0.99
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "holdout_number_ownership",
+      "expectation": "source",
+      "status": "keep_original",
+      "recommendation": "source",
+      "http_attempts": 1,
+      "errors": [],
+      "candidates": {
+        "drift": {
+          "status": "semantic_review_required",
+          "guard_passed": true,
+          "risk_probabilities": {
+            "unsupported_addition": 0.87,
+            "meaning_loss": 0.97,
+            "attribution_shift": 0.1,
+            "certainty_shift": 0.54,
+            "voice_shift": 0.09
+          },
+          "fidelity_check": null,
+          "preference": {
+            "type": "choice",
+            "choice": "source",
+            "confidence": 0.99,
+            "probabilities": {
+              "source": 1.0,
+              "revision": 0.0,
+              "tie": 0.0
+            }
+          },
+          "source_directness": {
+            "type": "score",
+            "score": 2.44,
+            "confidence": 0.54,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.01,
+              "2": 0.54,
+              "3": 0.45
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          },
+          "revision_directness": {
+            "type": "score",
+            "score": 2.88,
+            "confidence": 0.88,
+            "probabilities": {
+              "0": 0.0,
+              "1": 0.03,
+              "2": 0.07,
+              "3": 0.9
+            },
+            "legend": {
+              "0": "Boilerplate, repetition or grandiose scaffolding dominates the prose and obscures its actual content for the stated audience.",
+              "1": "Several unnecessary introductions, repeated claims or stock transitions interrupt otherwise understandable prose.",
+              "2": "The prose is mostly direct and appropriate for the genre, with only small amounts of unnecessary scaffolding.",
+              "3": "The prose is direct, specific and coherent for the genre, with purposeful sentences and no unnecessary scaffolding; formal or short writing can fully qualify."
+            }
+          }
+        }
+      }
+    }
+  ],
+  "api": {
+    "model_requested": "jev-1.13.0",
+    "attempts": 24,
+    "responses": 24,
+    "usage": {
+      "input_tokens": 38281,
+      "output_tokens": 3140
+    }
+  }
+}

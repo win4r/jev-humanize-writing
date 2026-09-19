@@ -1,0 +1,16 @@
+{
+  "reviewer": "host-agent",
+  "source_sha256": "178094fad629fe71ef0874c7214b8c8f03fae49f3575e2dd6929861e5f4feec8",
+  "final_sha256": "adb0595e9713cb3c362e12bb25bf145f2438190e8d8e9b98a6bd7cf01b7d9a9f",
+  "adopted": "compact",
+  "jev_recommendation": "compact",
+  "review_scope": [
+    "claims and entities",
+    "numeric ownership and units",
+    "attribution and certainty",
+    "conditions and negation",
+    "author voice and source coverage"
+  ],
+  "independent_fact_check": false,
+  "note": "逐句核对所选正文；未新增事实、经历或适用范围。source 表示按保守建议保留原稿。"
+}

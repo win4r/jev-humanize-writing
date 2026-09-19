@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jev 自然写作编辑"
+  short_description: "让 Jev 辅助诊断文风、比较改稿并复核含义，保留事实与作者语气"
+  default_prompt: "Use $jev-humanize-writing to make this draft read more naturally, preserving facts, attribution, and voice, and use Jev to compare the revision."

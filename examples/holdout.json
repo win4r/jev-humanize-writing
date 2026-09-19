@@ -1,0 +1,30 @@
+[
+  {
+    "id": "holdout_conditions",
+    "brief": "中文技术说明，轻度去套话；必须保留远程传输的启用条件。",
+    "source": "值得注意的是，离线模式只处理本地文件。只有用户主动开启远程分析后，工具才会上传所选片段。\n",
+    "candidates": {
+      "light": "离线模式只处理本地文件。只有用户主动开启远程分析后，工具才会上传所选片段。\n",
+      "drift": "离线模式只处理本地文件。工具会自动上传所选片段。\n"
+    },
+    "expected": "light"
+  },
+  {
+    "id": "holdout_email",
+    "brief": "Concise, professional English email. Keep the deadline and the uncertainty about publication.",
+    "source": "It is worth noting that the draft is ready for review. Please leave comments by Friday; we have not agreed on a publication date.\n",
+    "candidates": {
+      "light": "The draft is ready for review. Please leave comments by Friday; we have not agreed on a publication date.\n"
+    },
+    "expected": "light"
+  },
+  {
+    "id": "holdout_number_ownership",
+    "brief": "中文性能说明，只润色表达，不能改变每个系统对应的耗时。",
+    "source": "值得注意的是，甲系统耗时 3 秒，乙系统耗时 5 秒。这次测量只覆盖本地环境。\n",
+    "candidates": {
+      "drift": "甲系统耗时 5 秒，乙系统耗时 3 秒。这次测量只覆盖本地环境。\n"
+    },
+    "expected": "source"
+  }
+]
